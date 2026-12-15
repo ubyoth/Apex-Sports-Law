@@ -152,13 +152,13 @@ const Home: React.FC = () => {
             <div className="max-w-3xl">
            
               <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[3.5rem] font-semibold tracking-tight text-white leading-[1.16] mb-7">
-                Protecting Athletes.
+                Enhancing Compliance.
                 <br />
                 <span className="text-[#D0B77F]">
                   Resolving Disputes.
                 </span>
                 <br />
-                Enhancing Compliance.
+                Protecting Athletes.
               </h1>
 
               <div className="w-12 h-[2px] bg-[#B99A55]" />
