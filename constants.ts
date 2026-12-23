@@ -130,6 +130,19 @@ export const OUR_WORK: SuccessStory[] = [
   }
 ];
 
+const EBOOK_POST: Post = {
+  id: "field-of-play-doctrine-part-i",
+  slug: "field-of-play-doctrine-cas-senegal-morocco-part-i",
+  title:
+    "“Field Of Play” Doctrine: The Decision of The Court Of Arbitration For Sport (CAS) in Senegalese Football Federation (FSF) and The Royal Moroccan Football Federation (FRMF)--Part I",
+  excerpt:
+    "An examination of the dispute arising from the 2025 African Cup of Nations (AFCON) final between the Senegalese Football Federation (FSF) and the Royal Moroccan Football Federation (FRMF). Part I considers the facts of the dispute, the match officials' reports, and the findings of the CAF Disciplinary Board and CAF Appeal Board. The CAS proceedings and decision will be examined in Part II.",
+  imageUrl:
+    "https://res.cloudinary.com/dq7vjblwd/image/upload/pg_1,f_jpg,w_1200,q_auto/v1797977349/FIELD_OF_PLAY_DOCTRINE_E-BOOK_BY_APEX_ADVOCATES_xo7ucq.pdf",
+  category: "Downloadable E-book",
+  author: "Apex Advocates",
+};
+
 export const BLOG_POSTS: BlogPost[] = [
   {
     id: "bp1",
