@@ -170,10 +170,7 @@ const EBOOK: React.FC = () => {
 
             {/* Ebook Information */}
             <div>
-              <span className="inline-flex items-center gap-2 text-accent-gold text-xs font-black uppercase tracking-[0.2em] mb-5">
-                Free Legal Publication
-              </span>
-
+           
               <h1 className="text-3xl sm:text-4xl font-black leading-tight text-black dark:text-white mb-6">
                 {TITLE}
               </h1>
