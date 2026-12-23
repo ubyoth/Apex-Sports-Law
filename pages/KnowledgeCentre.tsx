@@ -20,6 +20,19 @@ type Post = {
   author?: string;
 };
 
+const EBOOK_POST: Post = {
+  id: "field-of-play-doctrine-part-i",
+  slug: "field-of-play-doctrine-cas-senegal-morocco-part-i",
+  title:
+    "“Field Of Play” Doctrine: The Decision of The Court Of Arbitration For Sport (CAS) in Senegalese Football Federation (FSF) and The Royal Moroccan Football Federation (FRMF)--Part I",
+  excerpt:
+    "An examination of the dispute arising from the 2025 African Cup of Nations (AFCON) final between the Senegalese Football Federation (FSF) and the Royal Moroccan Football Federation (FRMF). Part I considers the facts of the dispute, match officials' reports, and the findings of the CAF Disciplinary Board and CAF Appeal Board. The CAS proceedings and decision will be examined in Part II.",
+  imageUrl:
+    "https://res.cloudinary.com/dq7vjblwd/image/upload/pg_1,f_jpg,w_1200,q_auto/v1797977349/FIELD_OF_PLAY_DOCTRINE_E-BOOK_BY_APEX_ADVOCATES_c2r01r.pdf",
+  category: "Downloadable E-book",
+  author: "Apex Advocates",
+};
+
 function parsePostDate(input?: string): Date | null {
   if (!input) return null;
 
@@ -79,12 +92,17 @@ const KnowledgeCentre: React.FC = () => {
     setVisiblePosts((prev) => prev + POSTS_PER_CLICK);
 
   const posts = useMemo(() => {
-    return (BLOG_POSTS as unknown as Post[]).slice().sort((a, b) => {
+  const articles = (BLOG_POSTS as unknown as Post[])
+    .slice()
+    .sort((a, b) => {
       const dateA = parsePostDate(a.date)?.getTime() ?? 0;
       const dateB = parsePostDate(b.date)?.getTime() ?? 0;
       return dateB - dateA;
     });
-  }, []);
+
+  // Keep the downloadable eBook at the top of the Knowledge Centre.
+  return [EBOOK_POST, ...articles];
+}, []);
 
   useEffect(() => {
     const saved = localStorage.getItem("apexBookmarkedPosts");
@@ -125,7 +143,7 @@ const KnowledgeCentre: React.FC = () => {
         });
       } else if (navigator.clipboard) {
         await navigator.clipboard.writeText(articleUrl);
-        alert("Article link copied to clipboard.");
+        alert("Resource link copied to clipboard.");
       } else {
         window.prompt("Copy this link:", articleUrl);
       }
@@ -256,7 +274,7 @@ const KnowledgeCentre: React.FC = () => {
                 </div>
 
                 <span className="text-[11px] text-muted font-medium whitespace-nowrap">
-                  {posts.length} Articles
+                  {posts.length} Resources
                 </span>
               </div>
 
@@ -315,15 +333,19 @@ const KnowledgeCentre: React.FC = () => {
                         </p>
 
                         <Link
-                          to={`/knowledge/${post.slug}`}
-                          className="text-[#A88B4D] text-[10px] font-semibold uppercase tracking-[0.14em] flex items-center gap-2 mb-5 group-hover:gap-3 transition-all"
-                          aria-label={`Read full brief: ${post.title}`}
-                        >
-                          Read Full Brief
-                          <span className="material-icons text-sm">
-                            east
-                          </span>
-                        </Link>
+  to={`/knowledge/${post.slug}`}
+  className="text-[#A88B4D] text-[10px] font-semibold uppercase tracking-[0.14em] flex items-center gap-2 mb-5 group-hover:gap-3 transition-all"
+  aria-label={
+    post.slug === EBOOK_POST.slug
+      ? `View eBook: ${post.title}`
+      : `Read full brief: ${post.title}`
+  }
+>
+  {post.slug === EBOOK_POST.slug ? "View E-book" : "Read Full Brief"}
+  <span className="material-icons text-sm">
+    east
+  </span>
+</Link>
 
                         <div className="pt-4 border-t border-[#E9E6DE] flex items-center justify-between gap-3">
                           <span className="text-[10px] font-medium text-[#737373] truncate">
@@ -336,7 +358,7 @@ const KnowledgeCentre: React.FC = () => {
                               onClick={() => handleShare(post)}
                               className="text-[#888888] hover:text-[#A88B4D] transition-colors"
                               aria-label={`Share post: ${post.title}`}
-                              title="Share article"
+                              title="Share resource"
                             >
                               <span className="material-icons text-lg">
                                 share
