@@ -34,35 +34,11 @@ const SportsLaw: React.FC = () => {
           </h1>
 
           <p className="max-w-3xl mx-auto text-base md:text-lg text-[#D0D0D0] leading-relaxed font-light">
-            Providing airtight legal protection and strategic management for world-class athletes, agencies, and sports organizations in the Nigerian and global markets.
+            Providing airtight legal protection and strategic management for world-class athletes, agencies, and sports organizations in the Nigerian and global markets.   Defending athlete interests on and off the field, from transfer windows to disciplinary chambers and commercial endorsements.
           </p>
         </div>
       </section>
 
-      {/* The Arena of Law: Visual Break Section */}
-      <section className="py-20 md:py-24 bg-[#F4F2ED]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
-
-            {/* Sports Equipment Side */}
-            <div className="relative group overflow-hidden border border-[#E9E6DE] h-[420px] md:h-[500px]">
-              <img
-                src="https://images.unsplash.com/photo-1575361204480-aadea25e6e68?q=80&w=2071&auto=format&fit=crop"
-                alt="Sports Equipment"
-                className="w-full h-full object-cover grayscale transition-all duration-700 group-hover:scale-105 group-hover:grayscale-0"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#202020] via-[#202020]/25 to-transparent flex flex-col justify-end p-8 md:p-12">
-                <span className="text-[#D0B477] font-semibold uppercase tracking-[0.2em] text-[10px] mb-4">
-                  The Arena of Performance
-                </span>
-                <h3 className="font-serif text-3xl md:text-4xl font-medium text-white">
-                  Strategic Advocacy
-                </h3>
-                <p className="mt-4 text-[#D0D0D0] text-sm leading-relaxed max-w-xs">
-                  Defending athlete interests on and off the field, from transfer windows to disciplinary chambers and commercial endorsements.
-                </p>
-              </div>
-            </div>
 
           </div>
         </div>
@@ -181,10 +157,7 @@ const SportsLaw: React.FC = () => {
       {/* Call to Action */}
       <section className="py-20 md:py-24 text-center bg-[#202020]">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
-          <h2 className="font-serif text-3xl md:text-4xl font-medium text-white mb-7 leading-tight">
-            Elevate Your Career with Elite Counsel
-          </h2>
-
+       
           <p className="text-[#D0D0D0] text-base md:text-lg mb-10 leading-relaxed">
             Whether you are a rising talent or an established professional, our Sports Law division provides the strategic backbone your career needs.
           </p>
