@@ -11,16 +11,16 @@ const SLUG =
 const PAGE_URL = `${SITE_URL}/knowledge/${SLUG}`;
 
 const PDF_URL =
-  "https://res.cloudinary.com/dq7vjblwd/image/upload/v1797977349/FIELD_OF_PLAY_DOCTRINE_E-BOOK_BY_APEX_ADVOCATES_c2r01r.pdf";
+  "https://res.cloudinary.com/dq7vjblwd/image/upload/v1798021950/FIELD_OF_PLAY_DOCTRINE_E-BOOK_BY_APEX_ADVOCATES_xo7ucq.pdf";
 
 // Cloudinary first-page PDF preview.
 // This transformation renders page 1 as a JPEG.
 const COVER_IMAGE =
-  "https://res.cloudinary.com/dq7vjblwd/image/upload/pg_1,f_jpg,w_1200,q_auto/v1797977349/FIELD_OF_PLAY_DOCTRINE_E-BOOK_BY_APEX_ADVOCATES_c2r01r.pdf";
+  "https://res.cloudinary.com/dq7vjblwd/image/upload/pg_1,f_jpg,w_1200,q_auto/v1797977349/FIELD_OF_PLAY_DOCTRINE_E-BOOK_BY_APEX_ADVOCATES_xo7ucq.pdf";
 
 // Attachment delivery URL for downloading.
 const DOWNLOAD_URL =
-  "https://res.cloudinary.com/dq7vjblwd/image/upload/fl_attachment/v1797977349/FIELD_OF_PLAY_DOCTRINE_E-BOOK_BY_APEX_ADVOCATES_c2r01r.pdf";
+  "https://res.cloudinary.com/dq7vjblwd/image/upload/v1798021950/FIELD_OF_PLAY_DOCTRINE_E-BOOK_BY_APEX_ADVOCATES_xo7ucq.pdf";
 
 const TITLE =
   "“Field Of Play” Doctrine: The Decision of The Court Of Arbitration For Sport (CAS) in Senegalese Football Federation (FSF) and The Royal Moroccan Football Federation (FRMF) – Part I";
