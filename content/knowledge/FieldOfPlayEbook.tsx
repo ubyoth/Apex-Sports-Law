@@ -5,22 +5,17 @@ import { Link } from "react-router-dom";
 
 const SITE_URL = "https://apexsportslaw.com";
 
-const SLUG =
-  "field-of-play-doctrine-cas-senegal-morocco-part-i";
+const SLUG = "field-of-play-doctrine-cas-senegal-morocco-part-i";
 
 const PAGE_URL = `${SITE_URL}/knowledge/${SLUG}`;
 
 const PDF_URL =
   "https://res.cloudinary.com/dq7vjblwd/image/upload/v1798021950/FIELD_OF_PLAY_DOCTRINE_E-BOOK_BY_APEX_ADVOCATES_xo7ucq.pdf";
 
-// Cloudinary first-page PDF preview.
-// This transformation renders page 1 as a JPEG.
 const COVER_IMAGE =
-  "https://res.cloudinary.com/dq7vjblwd/image/upload/pg_1,f_jpg,w_1200,q_auto/v1797977349/FIELD_OF_PLAY_DOCTRINE_E-BOOK_BY_APEX_ADVOCATES_xo7ucq.pdf";
+  "https://res.cloudinary.com/dq7vjblwd/image/upload/pg_1,f_jpg,w_1200,q_auto/v1798021950/FIELD_OF_PLAY_DOCTRINE_E-BOOK_BY_APEX_ADVOCATES_xo7ucq.pdf";
 
-// Attachment delivery URL for downloading.
-const DOWNLOAD_URL =
-  "https://res.cloudinary.com/dq7vjblwd/image/upload/v1798021950/FIELD_OF_PLAY_DOCTRINE_E-BOOK_BY_APEX_ADVOCATES_xo7ucq.pdf";
+const DOWNLOAD_URL = PDF_URL;
 
 const TITLE =
   "“Field Of Play” Doctrine: The Decision of The Court Of Arbitration For Sport (CAS) in Senegalese Football Federation (FSF) and The Royal Moroccan Football Federation (FRMF) – Part I";
@@ -91,9 +86,7 @@ const EBOOK: React.FC = () => {
   return (
     <>
       <Helmet>
-        <title>
-          Field of Play Doctrine – Part I | Apex Sports Law
-        </title>
+        <title>Field of Play Doctrine – Part I | Apex Sports Law</title>
 
         <meta name="description" content={DESCRIPTION} />
         <link rel="canonical" href={PAGE_URL} />
@@ -123,12 +116,14 @@ const EBOOK: React.FC = () => {
 
       <div className="min-h-screen bg-white dark:bg-black py-16 sm:py-20">
         <main className="max-w-5xl mx-auto px-6">
-
           {/* Breadcrumb */}
           <nav aria-label="Breadcrumb" className="mb-8 text-sm">
             <ol className="flex flex-wrap items-center gap-2 text-slate-500">
               <li>
-                <Link to="/" className="hover:text-accent-gold transition-colors">
+                <Link
+                  to="/"
+                  className="hover:text-accent-gold transition-colors"
+                >
                   Home
                 </Link>
               </li>
@@ -161,7 +156,6 @@ const EBOOK: React.FC = () => {
 
           {/* Ebook Hero */}
           <section className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-
             {/* Ebook Cover */}
             <div className="flex justify-center">
               <div className="w-full max-w-sm rounded-2xl overflow-hidden shadow-2xl border border-slate-200 dark:border-accent-gold/20 bg-slate-100 dark:bg-neutral-900">
@@ -177,13 +171,12 @@ const EBOOK: React.FC = () => {
             {/* Ebook Information */}
             <div>
               <span className="inline-flex items-center gap-2 text-accent-gold text-xs font-black uppercase tracking-[0.2em] mb-5">
-             
+                Free Legal Publication
+              </span>
 
               <h1 className="text-3xl sm:text-4xl font-black leading-tight text-black dark:text-white mb-6">
                 {TITLE}
               </h1>
-
-           
 
               <p className="text-base text-slate-600 dark:text-slate-300 leading-relaxed mb-8">
                 An examination of one of the most consequential football
@@ -194,16 +187,16 @@ const EBOOK: React.FC = () => {
               </p>
 
               <div className="flex flex-col gap-4">
-
                 <a
                   href={DOWNLOAD_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  download
                   className="inline-flex items-center justify-center gap-3 px-7 py-4 rounded-xl bg-accent-gold text-black font-black uppercase tracking-widest text-xs hover:bg-yellow-600 transition-all shadow-lg"
                 >
                   <span className="material-icons text-lg">download</span>
                   Download eBook (PDF)
                 </a>
-
-               
               </div>
 
               <p className="text-xs text-slate-500 mt-5">
@@ -214,13 +207,11 @@ const EBOOK: React.FC = () => {
 
           {/* About the Publication */}
           <section className="mt-20 pt-12 border-t border-slate-200 dark:border-accent-gold/10">
-
             <h2 className="text-2xl font-bold text-black dark:text-white mb-6">
               About This Publication
             </h2>
 
             <div className="space-y-5 text-lg text-slate-700 dark:text-slate-300 leading-relaxed">
-
               <p>
                 The 2025 Africa Cup of Nations (AFCON) final between Senegal
                 and Morocco will go down as one of the most dramatic finals
@@ -240,19 +231,16 @@ const EBOOK: React.FC = () => {
                 insight into the decisions reached by the relevant
                 football disciplinary authorities.
               </p>
-
             </div>
           </section>
 
           {/* What the Ebook Covers */}
           <section className="mt-14">
-
             <h2 className="text-2xl font-bold text-black dark:text-white mb-8">
               What This Publication Covers
             </h2>
 
             <div className="space-y-5">
-
               {[
                 "The facts that gave rise to the dispute between Senegal and Morocco.",
                 "The official report from the match officials.",
@@ -272,7 +260,6 @@ const EBOOK: React.FC = () => {
                   </p>
                 </div>
               ))}
-
             </div>
 
             <div className="mt-8 p-6 rounded-xl bg-slate-50 dark:bg-neutral-900 border border-slate-200 dark:border-accent-gold/10">
@@ -286,12 +273,10 @@ const EBOOK: React.FC = () => {
                 determination on the dispute.
               </p>
             </div>
-
           </section>
 
           {/* Download CTA */}
           <section className="mt-16 p-8 sm:p-10 rounded-2xl bg-black text-white text-center border border-accent-gold/20">
-
             <span className="material-icons text-accent-gold text-4xl mb-4">
               picture_as_pdf
             </span>
@@ -302,15 +287,15 @@ const EBOOK: React.FC = () => {
 
             <a
               href={DOWNLOAD_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              download
               className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-xl bg-accent-gold text-black font-black uppercase tracking-widest text-xs hover:bg-yellow-600 transition-all"
             >
               <span className="material-icons">download</span>
               Download Free eBook
             </a>
-
           </section>
-
-          
         </main>
       </div>
     </>
