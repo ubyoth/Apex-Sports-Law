@@ -3,7 +3,41 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 
 const SportsLaw: React.FC = () => {
-  const bridgeTransferUrl = "https://medium.com/@othmany13/bridge-transfers-in-football-what-you-need-to-know-0e434faf0fb1";
+  const bridgeTransferUrl =
+    "https://medium.com/@othmany13/bridge-transfers-in-football-what-you-need-to-know-0e434faf0fb1";
+
+  const services = [
+    {
+      title: "Contractual Strategy",
+      icon: "description",
+      details: [
+        "Negotiation of Professional Playing Contracts",
+        "Endorsement & Sponsorship Agreements",
+        "Image Rights Licensing & Protection",
+        "International Transfer Governance"
+      ]
+    },
+    {
+      title: "Dispute Resolution",
+      icon: "gavel",
+      details: [
+        "Representation before FIFA & CAS",
+        "Employment Dispute Mediation",
+        "Disciplinary Hearing Defense",
+        "Anti-Doping Compliance & Appeals"
+      ]
+    },
+    {
+      title: "Brand Management",
+      icon: "verified",
+      details: [
+        "Trademarking Personal Brands",
+        "Digital Media & Content Governance",
+        "Philanthropic Foundation Setup",
+        "Intellectual Property Enforcement"
+      ]
+    }
+  ];
 
   return (
     <div className="min-h-screen bg-[#FAF9F6]">
@@ -30,17 +64,18 @@ const SportsLaw: React.FC = () => {
 
           <h1 className="font-serif text-4xl md:text-6xl lg:text-7xl font-medium text-white mb-6 leading-tight">
             Sports Law & <br />
-            <span className="text-[#B99A55]">Athlete Representation</span>
+            <span className="text-[#B99A55]">
+              Athlete Representation
+            </span>
           </h1>
 
           <p className="max-w-3xl mx-auto text-base md:text-lg text-[#D0D0D0] leading-relaxed font-light">
-            Providing airtight legal protection and strategic management for world-class athletes, agencies, and sports organizations in the Nigerian and global markets.   Defending athlete interests on and off the field, from transfer windows to disciplinary chambers and commercial endorsements.
+            Providing airtight legal protection and strategic management for
+            world-class athletes, agencies, and sports organizations in the
+            Nigerian and global markets. Defending athlete interests on and
+            off the field, from transfer windows to disciplinary chambers
+            and commercial endorsements.
           </p>
-        </div>
-      </section>
-
-
-          </div>
         </div>
       </section>
 
@@ -48,38 +83,7 @@ const SportsLaw: React.FC = () => {
       <section className="py-20 md:py-24 bg-[#FAF9F6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 md:gap-8">
-            {[
-              {
-                title: "Contractual Strategy",
-                icon: "description",
-                details: [
-                  "Negotiation of Professional Playing Contracts",
-                  "Endorsement & Sponsorship Agreements",
-                  "Image Rights Licensing & Protection",
-                  "International Transfer Governance"
-                ]
-              },
-              {
-                title: "Dispute Resolution",
-                icon: "gavel",
-                details: [
-                  "Representation before FIFA & CAS",
-                  "Employment Dispute Mediation",
-                  "Disciplinary Hearing Defense",
-                  "Anti-Doping Compliance & Appeals"
-                ]
-              },
-              {
-                title: "Brand Management",
-                icon: "verified",
-                details: [
-                  "Trademarking Personal Brands",
-                  "Digital Media & Content Governance",
-                  "Philanthropic Foundation Setup",
-                  "Intellectual Property Enforcement"
-                ]
-              }
-            ].map((service, i) => (
+            {services.map((service, i) => (
               <div
                 key={i}
                 className="bg-white border border-[#E9E6DE] p-8 md:p-9 hover:border-[#B99A55]/60 transition-all duration-300 group"
@@ -113,10 +117,11 @@ const SportsLaw: React.FC = () => {
         </div>
       </section>
 
-      {/* Featured Insight - Now using the Bridge Transfers Brief */}
+      {/* Featured Insight */}
       <section className="bg-[#F4F2ED] py-20 md:py-24 border-y border-[#E9E6DE]">
         <div className="max-w-5xl mx-auto px-4 sm:px-6">
           <div className="bg-white p-7 md:p-10 lg:p-12 border border-[#E9E6DE] flex flex-col md:flex-row items-center gap-8 md:gap-12">
+
             <div className="w-full md:w-1/3">
               <div className="relative group overflow-hidden border border-[#E9E6DE]">
                 <img
@@ -137,7 +142,10 @@ const SportsLaw: React.FC = () => {
               </h3>
 
               <p className="text-[#666666] text-sm md:text-base mb-7 leading-relaxed">
-                Exploring the regulatory complexities and FIFA's stance on bridge transfers in domestic and international football. A critical analysis of player mobility and club obligations by Yahaya Othman.
+                Exploring the regulatory complexities and FIFA's stance on
+                bridge transfers in domestic and international football.
+                A critical analysis of player mobility and club obligations
+                by Yahaya Othman.
               </p>
 
               <a
@@ -147,9 +155,12 @@ const SportsLaw: React.FC = () => {
                 className="text-[#A88B4D] font-semibold inline-flex items-center gap-2 hover:gap-4 transition-all duration-300 uppercase tracking-wider text-xs"
               >
                 Read Full Professional Brief
-                <span className="material-icons text-sm">arrow_forward</span>
+                <span className="material-icons text-sm">
+                  arrow_forward
+                </span>
               </a>
             </div>
+
           </div>
         </div>
       </section>
@@ -157,9 +168,11 @@ const SportsLaw: React.FC = () => {
       {/* Call to Action */}
       <section className="py-20 md:py-24 text-center bg-[#202020]">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
-       
+
           <p className="text-[#D0D0D0] text-base md:text-lg mb-10 leading-relaxed">
-            Whether you are a rising talent or an established professional, our Sports Law division provides the strategic backbone your career needs.
+            Whether you are a rising talent or an established professional,
+            our Sports Law division provides the strategic backbone your
+            career needs.
           </p>
 
           <a
@@ -170,6 +183,7 @@ const SportsLaw: React.FC = () => {
           >
             Request Private Consultation
           </a>
+
         </div>
       </section>
 
