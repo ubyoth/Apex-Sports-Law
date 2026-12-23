@@ -28,7 +28,7 @@ import FootballContractJustCause from './content/knowledge/termination-of-footba
 import FIFAArticle14AbusiveConduct from './content/knowledge/fifa-article-14-2-abusive-conduct-football-contract';
 import TerminationOutstandingSalaries from './content/knowledge/termination-football-contract-outstanding-salaries-fifa-article-14bis';
 import FIFARSTP2027 from "./content/knowledge/fifa-rstp-2027-what-is-new";
-import EBOOK from "./content/FieldOfPlayEbook";
+import EBOOK from "./content/knowledge/FieldOfPlayEbook";
 
 const ScrollToTop: React.FC = () => {
   const { pathname, hash } = useLocation();
