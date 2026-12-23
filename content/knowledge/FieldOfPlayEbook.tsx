@@ -177,17 +177,13 @@ const EBOOK: React.FC = () => {
             {/* Ebook Information */}
             <div>
               <span className="inline-flex items-center gap-2 text-accent-gold text-xs font-black uppercase tracking-[0.2em] mb-5">
-                <span className="w-2 h-2 rounded-full bg-accent-gold" />
-                Apex Sports Law Publication
-              </span>
+             
 
               <h1 className="text-3xl sm:text-4xl font-black leading-tight text-black dark:text-white mb-6">
                 {TITLE}
               </h1>
 
-              <p className="text-sm font-bold uppercase tracking-widest text-slate-500 mb-8">
-                Part I · Downloadable Legal Publication
-              </p>
+           
 
               <p className="text-base text-slate-600 dark:text-slate-300 leading-relaxed mb-8">
                 An examination of one of the most consequential football
@@ -207,16 +203,7 @@ const EBOOK: React.FC = () => {
                   Download eBook (PDF)
                 </a>
 
-                <a
-                  href={PDF_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-3 px-7 py-4 rounded-xl border border-slate-300 dark:border-accent-gold/30 text-black dark:text-white font-bold text-xs uppercase tracking-widest hover:bg-slate-100 dark:hover:bg-white/5 transition-all"
-                >
-                  <span className="material-icons text-lg">menu_book</span>
-                  Read Online
-                </a>
-
+               
               </div>
 
               <p className="text-xs text-slate-500 mt-5">
@@ -313,11 +300,6 @@ const EBOOK: React.FC = () => {
               Read the Full Publication
             </h2>
 
-            <p className="text-slate-300 max-w-xl mx-auto mb-8 leading-relaxed">
-              Access the complete Part I publication and explore the
-              legal issues arising from this landmark football dispute.
-            </p>
-
             <a
               href={DOWNLOAD_URL}
               className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-xl bg-accent-gold text-black font-black uppercase tracking-widest text-xs hover:bg-yellow-600 transition-all"
@@ -328,37 +310,7 @@ const EBOOK: React.FC = () => {
 
           </section>
 
-          {/* Legal Support CTA */}
-          <section className="mt-12 p-8 rounded-2xl border border-accent-gold/20 bg-black text-white">
-
-            <h2 className="text-xl font-bold text-accent-gold mb-3">
-              Need Legal Support on Football Regulations or Disputes?
-            </h2>
-
-            <p className="text-slate-300 mb-6 leading-relaxed">
-              Explore our Sports Law practice or send a confidential
-              inquiry for a tailored review of your matter.
-            </p>
-
-            <div className="flex flex-col sm:flex-row gap-4">
-
-              <Link
-                to="/practices/sports"
-                className="inline-flex items-center justify-center px-6 py-3 rounded-xl bg-accent-gold text-black font-black uppercase tracking-widest text-xs hover:bg-yellow-600 transition-all"
-              >
-                Sports Law Practice
-              </Link>
-
-              <Link
-                to="/contact#direct-inquiry"
-                className="inline-flex items-center justify-center px-6 py-3 rounded-xl border border-white/20 text-white font-black uppercase tracking-widest text-xs hover:bg-white/5 transition-all"
-              >
-                Contact the Firm
-              </Link>
-
-            </div>
-          </section>
-
+          
         </main>
       </div>
     </>
