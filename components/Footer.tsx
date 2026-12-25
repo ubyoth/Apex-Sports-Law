@@ -9,24 +9,25 @@ const Footer: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12 mb-14">
 
-          {/* Brand */}
-          <div className="space-y-6">
-            <div className="flex items-center gap-4">
-              <div className="w-11 h-11 flex items-center justify-center">
-                <img
-                  src="/logo.png"
-                  alt="Apex Advocates Logo"
-                  className="w-full h-full object-contain"
-                />
-              </div>
+          
+{/* Brand */}
+<div className="space-y-6">
+  <div className="flex items-center gap-4">
+    <div className="w-14 h-14 flex items-center justify-center shrink-0">
+      <img
+        src="/apex-navbar-logo.webp"
+        alt="Apex Advocates Logo"
+        className="w-full h-full object-contain"
+      />
+    </div>
 
-              <span className="font-serif text-xl font-medium tracking-tight text-white leading-tight">
-                Apex Advocates
-              </span>
-            </div>
+    <span className="font-serif text-xl font-medium tracking-tight text-white leading-tight">
+      Apex Advocates
+    </span>
+  </div>
 
             <p className="text-[#BDBDBD] text-sm leading-relaxed">
-              Leading full-service law practice providing strategic counsel across corporate transactions, commercial dispute resolution, labor law, and sports law. Committed to legal excellence and tailored advocacy for corporate clients, institutions, and individuals across Nigeria and Africa.
+              Leading full-service law practice providing strategic counsel across corporate transactions, commercial dispute resolution, labour law, and sports law. Committed to legal excellence and tailored advocacy for corporate clients, institutions, and individuals across Nigeria and Africa.
             </p>
 
             <div className="flex gap-3">
