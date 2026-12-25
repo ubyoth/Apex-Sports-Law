@@ -10,10 +10,10 @@ const SLUG = "field-of-play-doctrine-cas-senegal-morocco-part-i";
 const PAGE_URL = `${SITE_URL}/knowledge/${SLUG}`;
 
 const PDF_URL =
-  "https://res.cloudinary.com/dq7vjblwd/image/upload/v1798021950/FIELD_OF_PLAY_DOCTRINE_E-BOOK_BY_APEX_ADVOCATES_xo7ucq.pdf";
+  "https://res.cloudinary.com/dq7vjblwd/image/upload/fl_attachment/v1798021950/FIELD_OF_PLAY_DOCTRINE_E-BOOK_BY_APEX_ADVOCATES_xo7ucq.pdf";
 
 const COVER_IMAGE =
-  "https://res.cloudinary.com/dq7vjblwd/image/upload/pg_1,f_jpg,w_1200,q_auto/v1798021950/FIELD_OF_PLAY_DOCTRINE_E-BOOK_BY_APEX_ADVOCATES_xo7ucq.pdf";
+  "https://res.cloudinary.com/dq7vjblwd/image/upload/w_1200,q_auto/v1798027008/1_uhdy0v.jpg";
 
 const DOWNLOAD_URL = PDF_URL;
 
