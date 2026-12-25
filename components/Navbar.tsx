@@ -27,31 +27,27 @@ const Navbar: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
 
-          {/* Brand */}
-          <Link to="/" className="flex items-center gap-3">
-            <div className="w-11 h-11 flex items-center justify-center overflow-hidden shrink-0">
-              <img
-                src="/logo.png"
-                alt="Apex Advocates Logo"
-                className="w-full h-full object-contain"
-                onError={(e) => {
-                  const img = e.target as HTMLImageElement;
-                  img.onerror = null;
-                  img.src =
-                    'https://res.cloudinary.com/dq7vjblwd/image/upload/v1771280793/pngtree-high-quality-gold-medal-for-recognition-png-image_14451009_ptmpmx.png';
-                }}
-              />
-            </div>
+          
+{/* Brand */}
+<Link to="/" className="flex items-center gap-3">
+  <div className="w-11 h-11 flex items-center justify-center shrink-0">
+    <img
+      src="/apex-navbar-logo.webp"
+      alt="Apex Advocates Logo"
+      className="w-full h-full object-contain"
+    />
+  </div>
 
-            <div className="flex flex-col leading-none">
-              <span className="font-serif text-xl font-semibold tracking-tight text-[#202020] uppercase">
-                Apex
-              </span>
-              <span className="text-[9px] tracking-[0.22em] text-[#A88B4D] font-semibold uppercase mt-1">
-                Advocates
-              </span>
-            </div>
-          </Link>
+  <div className="flex flex-col leading-none">
+    <span className="font-serif text-xl font-semibold tracking-tight text-[#202020] uppercase">
+      Apex
+    </span>
+    <span className="text-[9px] tracking-[0.22em] text-[#A88B4D] font-semibold uppercase mt-1">
+      Advocates
+    </span>
+  </div>
+</Link>
+
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center gap-7 lg:gap-9">
