@@ -28,7 +28,7 @@ const EBOOK_POST: Post = {
   excerpt:
     "An examination of the dispute arising from the 2025 African Cup of Nations (AFCON) final between the Senegalese Football Federation (FSF) and the Royal Moroccan Football Federation (FRMF). Part I considers the facts of the dispute, match officials' reports, and the findings of the CAF Disciplinary Board and CAF Appeal Board. The CAS proceedings and decision will be examined in Part II.",
   imageUrl:
-    "https://res.cloudinary.com/dq7vjblwd/image/upload/pg_1,f_jpg,w_1200,q_auto/v1797977349/FIELD_OF_PLAY_DOCTRINE_E-BOOK_BY_APEX_ADVOCATES_c2r01r.pdf",
+    "https://res.cloudinary.com/dq7vjblwd/image/upload/w_1200,q_auto/v1798027008/1_uhdy0v.jpg",
   category: "Downloadable E-book",
   author: "Apex Advocates",
 };
